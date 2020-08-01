@@ -1,1 +1,1 @@
-**These are Django 📝 created by [filopd](https://github.com/filopd) 🦸.**
+**These are Django 📝 created by [filopd](https://github.com/filopd) 🦸‍♂️.**
