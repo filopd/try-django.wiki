@@ -1,0 +1,1 @@
+**These are Django 📝 created by [filopd](https://github.com/filopd) 🦸‍♂️.**
